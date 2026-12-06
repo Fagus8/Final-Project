@@ -171,4 +171,8 @@ src/
 
 ## 👤 ავტორი
 
-- **Fagus8** — [GitHub პროფილი](https://github.com/Fagus8)
+**ლაშა მეტრეველი (Lasha Metreveli)** — Full-Stack Developer
+
+- 🌐 პორტფოლიო: [fagus8.github.io](https://fagus8.github.io/)
+- 💼 LinkedIn: [linkedin.com/in/lashametreveli](https://www.linkedin.com/in/lashametreveli/)
+- 🐙 GitHub: [Fagus8](https://github.com/Fagus8)
