@@ -521,3 +521,24 @@
     grid-template-columns: 1fr;
   }
 }
+
+// ავტორის ხაზი გვერდის ბოლოში
+.credit {
+  margin-top: 8px;
+  padding: 20px 0 8px;
+  border-top: 1px solid $color-border;
+  color: $color-text-muted;
+  font-size: 0.85rem;
+  text-align: center;
+
+  a {
+    color: $color-primary;
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
+}
