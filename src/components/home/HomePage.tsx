@@ -48,7 +48,7 @@ export default async function HomePage() {
         />
         <footer className={styles.credit}>
           შექმნა:{" "}
-          <a href="https://fagus8.github.io/" target="_blank" rel="author noopener">
+          <a href="https://lasha-metreveli.github.io/" target="_blank" rel="author noopener">
             ლაშა მეტრეველი
           </a>
         </footer>

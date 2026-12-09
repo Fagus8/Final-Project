@@ -14,7 +14,7 @@ export const metadata = {
   // ქვეგვერდის სათაურს ბოლოში საიტის სახელი ემატება: „ექიმები | medical.ge“
   title: { default: "medical.ge", template: "%s | medical.ge" },
   description: "medical.ge — იპოვე ექიმი, აირჩიე კლინიკა და დაჯავშნე ვიზიტი ონლაინ.",
-  authors: [{ name: "Lasha Metreveli", url: "https://fagus8.github.io/" }],
+  authors: [{ name: "Lasha Metreveli", url: "https://lasha-metreveli.github.io/" }],
   creator: "Lasha Metreveli",
 };
 

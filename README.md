@@ -105,7 +105,7 @@ src/
 1. **დააკლონირეთ რეპოზიტორია:**
 
    ```bash
-   git clone https://github.com/Fagus8/Final-Project.git
+   git clone https://github.com/lasha-metreveli/Final-Project.git
    cd Final-Project
    ```
 
@@ -173,6 +173,6 @@ src/
 
 **ლაშა მეტრეველი (Lasha Metreveli)** — Full-Stack Developer
 
-- 🌐 პორტფოლიო: [fagus8.github.io](https://fagus8.github.io/)
+- 🌐 პორტფოლიო: [lasha-metreveli.github.io](https://lasha-metreveli.github.io/)
 - 💼 LinkedIn: [linkedin.com/in/lasha-metreveli](https://www.linkedin.com/in/lasha-metreveli/)
-- 🐙 GitHub: [Fagus8](https://github.com/Fagus8)
+- 🐙 GitHub: [lasha-metreveli](https://github.com/lasha-metreveli)
